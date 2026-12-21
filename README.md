@@ -7,13 +7,14 @@ My personal Claude Code skills, packaged as a plugin marketplace called **`dean-
 | `token-efficiency` | Context management, concise output, compaction, cheaper workflows |
 | `code-audit` | Reviews, security, performance, accessibility, dead code, dependency checks |
 | `web-design` | UI/UX, typography, layout, Tailwind, Framer Motion, maps, landing pages |
-| `media-generation` | AI image, video and voice generation (Open Higgsfield, VoiceStudio, model choice, prompting) |
+| `media-generation` | AI image, video and voice generation (Open Higgsfield, VoiceStudio, Tesseract video ads, model choice, prompting) |
 | `seo` | SEO and analytics: keyword and competitor research, technical SEO, rank tracking, privacy-friendly analytics (OpenSEO, Plausible) |
 | `knowledge` | AI knowledge bases: RAG Q&A over documents, site chatbots, MCP access to docs, current library docs (WeKnora, Context7) |
 | `productivity` | Tools for your own workflow: voice dictation, meeting notes, project management, scheduling, screen recording (OpenWhispr, OpenProject, Cal.com, Cap) |
 | `customer-support` | Live chat widgets, shared support inboxes, help centers for your and client sites (Chatwoot) |
 | `local-ai` | Run AI models on your own machine: local LLMs, embeddings and APIs (Ollama) |
 | `automation` | Workflow automation and integrations: n8n (+ n8n-MCP), webhooks, scheduled jobs |
+| `marketing` | Ads and sales: competitor ad research, direct-response copy and static ads, B2B prospecting and outbound (Spyglass, StefanBrain, Gojiberry skills) |
 | `agent-workflows` | How Claude Code works: workflow frameworks (Matt Pocock, Addy Osmani, Superpowers, GSD), memory (claude-mem), Anthropic's official skills |
 
 ## Use it in a project (no need to remember skills)
@@ -72,6 +73,8 @@ One line per skill. The full verdict (strengths, weaknesses, alternatives) is in
 | [`remotion`](plugins/media-generation/skills/remotion/SKILL.md) | media-generation | 🟡 Freemium | Videos with code in React: demos, promos, templated clips | Points to Remotion's official skills (not vendored, no upstream license); check Remotion's company license | `video` `react` `programmatic-video` |
 | [`yt-dlp`](plugins/media-generation/skills/yt-dlp/SKILL.md) | media-generation | 🟢 Free | Downloading own/licensed video or audio, clips, subtitles for transcripts | The standard tool; legal use only (own, licensed, CC). Not a YouTube Premium replacement | `video` `download` `audio` `subtitles` `cli` |
 | [`fooocus`](plugins/media-generation/skills/fooocus/SKILL.md) | media-generation | 🟢 Free | Free offline Midjourney-style images on a 4GB+ GPU | Good and free, but frozen on SDXL (LTS); Forge/ComfyUI for newer models | `ai-image` `stable-diffusion` `sdxl` `local-ai` `midjourney-alternative` |
+| [`tesseract-video-ad`](plugins/media-generation/skills/tesseract-video-ad/SKILL.md) | media-generation | 🟠 Pay-per-use | Short video ads, promos and reels from a product photo or a few words (9:16 / 16:9 / 1:1) | Fastest route to a social ad if you have a Tesseract account; every job is cost-capped. Hosted MCP (tesseract.dev, not the OCR engine). MIT | `ai-video` `video-ads` `promo` `social-video` `mcp` |
+| [`tesseract-photo-effects`](plugins/media-generation/skills/tesseract-photo-effects/SKILL.md) | media-generation | 🟠 Pay-per-use | Animated photo effects, product shots, making or editing pictures | 250+ ready effects with prices up front; good for social posts, overkill for one plain image. MIT | `ai-image` `photo-effects` `image-editing` `product-shots` `mcp` |
 | [`openseo`](plugins/seo/skills/openseo/SKILL.md) | seo | 🟠 Pay-per-use | Keyword/competitor research, SEO audits, rank tracking via self-hosted OpenSEO + its MCP | Legit Semrush replacement at low volume; you still pay DataForSEO per request. MIT | `seo` `keywords` `backlinks` `rank-tracking` `mcp` |
 | [`technical-seo`](plugins/seo/skills/technical-seo/SKILL.md) | seo | 🟢 Free | Implementing SEO in code: metadata, sitemaps, canonicals, JSON-LD, Web Vitals, internal links (Next.js specifics) | The fix-it half; pair with openseo for data (from ECC) | `seo` `nextjs` `structured-data` `web-vitals` |
 | [`plausible`](plugins/seo/skills/plausible/SKILL.md) | seo | 🟢 Free (self-host) | Cookieless, GDPR-friendly analytics on your and client sites | Default analytics; cloud for funnels/ecommerce, CE free for own sites. AGPL | `analytics` `privacy` `gdpr` `self-hosted` `ga-alternative` |
@@ -92,6 +95,15 @@ One line per skill. The full verdict (strengths, weaknesses, alternatives) is in
 | [`autoresearch`](plugins/local-ai/skills/autoresearch/SKILL.md) | local-ai | 🟠 Pay-per-use | Overnight autonomous LLM-training experiments on a rented GPU | Karpathy research toy; needs an H100-class GPU; isolate it (runs with permissions off). MIT | `ml-research` `llm-training` `autonomous-agents` `gpu` `experiments` |
 | [`n8n`](plugins/automation/skills/n8n/SKILL.md) | automation | 🟢 Free (self-host) | Automating processes: forms to CRM, notifications, AI pipelines, webhooks, Zapier replacement | Best self-hostable Zapier alternative; fair-code: free for own/clients' internal use, not to resell. Includes n8n-MCP: dev instance only, telemetry off (it uploads sanitized workflows by default) | `automation` `workflows` `integrations` `webhooks` `self-hosted` `mcp` |
 | [`cli-anything`](plugins/automation/skills/cli-anything/SKILL.md) | automation | 🟢 Free | Letting Claude drive desktop apps (Blender, GIMP, Inkscape, LibreOffice, Obsidian…) via agent CLIs | Useful; community CLIs are third-party code, so install one at a time, reviewed and pinned. Apache-2.0 | `automation` `cli` `desktop-apps` `agent-tools` `blender` |
+| [`spyglass-media`](plugins/marketing/skills/spyglass-media/SKILL.md) | marketing | 🟠 Pay-per-use | What ads a competitor runs; winning Meta ads and viral IG/TikTok posts on a topic; hooks and angles | Best ad-research tool here; billed per creative, so keep pulls small. Free Meta Ad Library is enough for one brand. MIT | `ad-research` `meta-ads` `tiktok` `competitors` `mcp` |
+| [`spyglass-accounts`](plugins/marketing/skills/spyglass-accounts/SKILL.md) | marketing | 🟠 Pay-per-use | Finding the right brand or creator in Spyglass, competitor or influencer discovery, indexing missing brands | Needed alongside spyglass-media; guards against wrong-brand matches. MIT | `ad-research` `competitors` `influencers` `creators` `mcp` |
+| [`stefanbrain`](plugins/marketing/skills/stefanbrain/SKILL.md) | marketing | 🔴 Paid | Direct-response hooks, ad copy, video ad scripts, landing page and email copy, copy reviews from StefanBrain | Strong DR method, but ~$499/mo: only if you or a client already pay. Claude alone is free and decent. MIT | `copywriting` `direct-response` `ad-copy` `hooks` `mcp` |
+| [`stefanbrain-images`](plugins/marketing/skills/stefanbrain-images/SKILL.md) | marketing | 🔴 Paid | Static ad images with headline or approved copy, from StefanBrain | Nice add-on to a StefanBrain plan; not a reason to subscribe. MIT | `static-ads` `ad-creatives` `meta-ads` `ai-image` `mcp` |
+| [`prospecting`](plugins/marketing/skills/prospecting/SKILL.md) | marketing | 🟡 Freemium | Finding B2B leads: companies, the person to contact, work email | Default lead finder; works from public pages, Gojiberry optional (~$99/mo). Never invents contacts. MIT | `sales` `prospecting` `lead-generation` `b2b` `gojiberry` |
+| [`buying-signals`](plugins/marketing/skills/buying-signals/SKILL.md) | marketing | 🟡 Freemium | Who is in market now (hiring, funding, job changes, intent); which signals to monitor | Strict about what counts as a signal; live monitoring needs Gojiberry. MIT | `sales` `buying-signals` `intent` `b2b` `gojiberry` |
+| [`lookalike-companies`](plugins/marketing/skills/lookalike-companies/SKILL.md) | marketing | 🟡 Freemium | Companies like a client's best customers, tiered with evidence | Good when there are 5+ real customers to clone. MIT | `sales` `lookalikes` `icp` `b2b` `gojiberry` |
+| [`outbound-campaigns`](plugins/marketing/skills/outbound-campaigns/SKILL.md) | marketing | 🟡 Freemium | Writing or reviewing cold LinkedIn and email sequences | Specific first lines, always paused until you approve sending. MIT | `sales` `outbound` `cold-email` `linkedin` `gojiberry` |
+| [`prioritize-accounts`](plugins/marketing/skills/prioritize-accounts/SKILL.md) | marketing | 🟡 Freemium | Who to contact today, hottest accounts, daily pipeline briefing | Evidence-based ranking with a next action per account; free on your own list. MIT | `sales` `prioritization` `pipeline` `b2b` `gojiberry` |
 | [`playbook`](plugins/agent-workflows/skills/playbook/SKILL.md) | agent-workflows | 🟢 Free | Every project and big task: decides which skills to use, in what order, and what needs your OK | The router; loaded via the project CLAUDE.md from `templates/CLAUDE.md` | `routing` `workflow` `project-setup` `defaults` |
 | [`workflow-frameworks`](plugins/agent-workflows/skills/workflow-frameworks/SKILL.md) | agent-workflows | 🟢 Free | Bigger builds with a spec → plan → build → verify loop: Matt Pocock's skills, Addy Osmani's agent-skills, Superpowers or GSD | One per project. Default: Matt Pocock's (no hooks, `/grill-me`). Superpowers has an always-on override skill; GSD (moved to open-gsd/gsd-core) ~30 hooks. All MIT | `workflows` `planning` `spec-driven` `tdd` `subagents` |
 | [`anthropic-skills`](plugins/agent-workflows/skills/anthropic-skills/SKILL.md) | agent-workflows | 🟢 Free | Which official Anthropic skills to install: Office/PDF documents, skill-creator, mcp-builder… | Install document-skills where projects make files, skill-creator for this repo; the rest mostly overlaps. Doc skills proprietary (use, don't copy) | `anthropic` `official` `documents` `skill-creator` `mcp` |
@@ -113,6 +125,7 @@ Skills/
 │   ├── customer-support/
 │   ├── local-ai/
 │   ├── automation/
+│   ├── marketing/
 │   └── agent-workflows/
 │       ├── .claude-plugin/plugin.json
 │       └── skills/<skill-name>/SKILL.md (+ SOURCE.md, scripts, references)
@@ -139,6 +152,7 @@ Inside a Claude Code session:
 /plugin install customer-support@dean-skills
 /plugin install local-ai@dean-skills
 /plugin install automation@dean-skills
+/plugin install marketing@dean-skills
 /plugin install agent-workflows@dean-skills
 ```
 
@@ -173,6 +187,7 @@ Copy `templates/project-settings.json` into the project's `.claude/settings.json
     "customer-support@dean-skills": true,
     "local-ai@dean-skills": true,
     "automation@dean-skills": true,
+    "marketing@dean-skills": true,
     "agent-workflows@dean-skills": true
   }
 }
