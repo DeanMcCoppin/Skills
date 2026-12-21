@@ -1,6 +1,6 @@
 ---
 name: playbook
-description: "Dean's master routing guide for the dean-skills marketplace: which skills and tools to use, in what order, for any project or task (new website or landing page, web app, redesign, audit, SEO, content, automation, media, client handover), what to set up per project, and what needs Dean's OK first. Use at the start of every new project or substantial task, whenever Dean describes a goal without naming skills, when unsure which skill applies, or when Dean says 'set up this project', 'use my skills' or 'do it the best way'."
+description: "Dean's master routing guide for the dean-skills marketplace: which skills and tools to use, in what order, for any project or task (new website or landing page, web app, redesign, audit, SEO, ads and sales, content, automation, media, client handover), what to set up per project, and what needs Dean's OK first. Use at the start of every new project or substantial task, whenever Dean describes a goal without naming skills, when unsure which skill applies, or when Dean says 'set up this project', 'use my skills' or 'do it the best way'."
 metadata:
   pricing: free
   cost: "Free. Points to other skills; some of those cost money, and this guide says when to ask."
@@ -35,7 +35,7 @@ Ask in **one batch** at the start of a project, with a recommended default for e
 2. **Set up the project**: Next.js + Tailwind + Framer Motion per `dean-design-taste`; `context7` for current docs; `playwright-cli` so you can see what you build. Offer both setups in the start-of-project question batch.
 3. **Design direction**: `design-inspiration` (landings.dev, rebrand.gallery, ilovecreatives) and `refero` (real product UI) → `design-md` (write the project's DESIGN.md) → for marketing sites with no brand yet, offer `design-skill-packs` → taste-skill. Premium business sites (law, agency, architect, restaurant): `editorial-themes`.
 4. **Build**: components from `component-libraries` (and `bencho-blocks` for tactile moments), animation with `motion` (React) or `gsap` (scroll storytelling), 3D with `spline` or `img2threejs`, charts `bklit-charts`, cinematic scroll pages `scroll-world` (pay-per-use, ask). Booking: `cal-com`. Live chat: `chatwoot`. Forms → automations: `n8n`.
-5. **Media**: images or video via `media-generation` skills (`open-higgsfield`, `fooocus`, `remotion`, `voicestudio`): ask before anything paid.
+5. **Media**: images or video via `media-generation` skills (`open-higgsfield`, `fooocus`, `remotion`, `voicestudio`, `tesseract-photo-effects`): ask before anything paid.
 6. **Check while building**: `playwright-cli` screenshots at 390 / 768 / 1440 after each section; `interface-polish` pass; `design-system` AI-slop check.
 7. **Before shipping**: `accessibility`, `react-performance`, `technical-seo`, `plausible` (analytics), `security-review` if there's any backend, then `production-audit` for the ship/block verdict.
 8. **After deploy**: `browser-qa` on the live URL.
@@ -60,6 +60,15 @@ Same as above, plus: `workflow-frameworks` (spec → plan → build; default Mat
 
 `technical-seo` (fix in code) + `openseo` (keyword and competitor data, pay-per-use, ask) + `plausible` (analytics). Research what people say: `agent-reach` (public channels only).
 
+## Ads and sales (for Dean or a client)
+
+Ask before connecting any of these MCP servers and before anything that costs money or contacts people.
+
+1. **Research**: `spyglass-accounts` (resolve the brand and its competitors) → `spyglass-media` (their winning ads, hooks, angles). Pay-per-use: keep pulls small.
+2. **Copy**: `stefanbrain` only if Dean or the client pays for it (~$499/mo); otherwise Claude writes the copy, informed by the research.
+3. **Creatives**: video ads `tesseract-video-ad`; statics `stefanbrain-images` (if subscribed) or `tesseract-photo-effects`; code-built videos `remotion`.
+4. **B2B leads and outreach**: `prospecting` (who) → `buying-signals` (who's in market now) or `lookalike-companies` (like the best customers) → `prioritize-accounts` (who today) → `outbound-campaigns` (draft, paused; sending needs Dean's yes). Gojiberry MCP is optional for all five.
+
 ## Other jobs
 
 | Dean wants… | Use |
@@ -69,7 +78,8 @@ Same as above, plus: `workflow-frameworks` (spec → plan → build; default Mat
 | Email, calendar, Drive, Sheets | `google-workspace-cli` |
 | Read a social post, video transcript | `agent-reach`, `yt-dlp` |
 | Docs chatbot or knowledge base | `weknora`; current library docs: `context7` |
-| Video, voice, images | `remotion`, `voicestudio`, `open-higgsfield`, `fooocus` |
+| Video, voice, images | `remotion`, `voicestudio`, `open-higgsfield`, `fooocus`, `tesseract-video-ad`, `tesseract-photo-effects` |
+| Competitor ads, ad copy, B2B leads, cold outreach | see **Ads and sales** above |
 | Local or private AI | `ollama` |
 | Project management, booking, notes | `openproject`, `cal-com`, `obsidian` / `appflowy` |
 | Screen recording, dictation | `cap`, `openwhispr` |

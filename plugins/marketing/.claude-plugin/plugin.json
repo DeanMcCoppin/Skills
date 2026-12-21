@@ -1,0 +1,23 @@
+{
+  "name": "marketing",
+  "displayName": "Marketing",
+  "version": "0.1.0",
+  "description": "Skills for marketing and sales: competitor ad research (Spyglass), direct-response ad copy and static ads (StefanBrain), and B2B prospecting, buying signals and outbound (Gojiberry skills).",
+  "author": {
+    "name": "DeanMcCoppin",
+    "url": "https://github.com/DeanMcCoppin"
+  },
+  "repository": "https://github.com/DeanMcCoppin/Skills",
+  "keywords": [
+    "marketing",
+    "ads",
+    "ad-research",
+    "copywriting",
+    "sales",
+    "prospecting",
+    "outbound",
+    "spyglass",
+    "stefanbrain",
+    "gojiberry"
+  ]
+}

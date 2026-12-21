@@ -1,6 +1,6 @@
 {
   "name": "dean-skills",
-  "description": "Dean's personal Claude Code skills, split into plugins you can enable per project: token efficiency, code audit, web design, media generation, SEO, knowledge bases, productivity, customer support, local AI, automation, and agent workflows.",
+  "description": "Dean's personal Claude Code skills, split into plugins you can enable per project: token efficiency, code audit, web design, media generation, SEO, knowledge bases, productivity, customer support, local AI, automation, marketing, and agent workflows.",
   "owner": {
     "name": "DeanMcCoppin",
     "url": "https://github.com/DeanMcCoppin"
@@ -126,6 +126,19 @@
         "workflows",
         "integrations",
         "n8n"
+      ]
+    },
+    {
+      "name": "marketing",
+      "source": "./plugins/marketing",
+      "description": "Marketing and sales: competitor ad research, direct-response ad copy and static ads, B2B prospecting, buying signals and outbound.",
+      "category": "marketing",
+      "tags": [
+        "ads",
+        "copywriting",
+        "sales",
+        "prospecting",
+        "mcp"
       ]
     },
     {

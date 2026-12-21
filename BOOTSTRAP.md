@@ -22,7 +22,8 @@ Create or merge `.claude/settings.json` in the project:
     "customer-support@dean-skills": true,
     "automation@dean-skills": true,
     "media-generation@dean-skills": true,
-    "local-ai@dean-skills": true
+    "local-ai@dean-skills": true,
+    "marketing@dean-skills": true
   }
 }
 ```
